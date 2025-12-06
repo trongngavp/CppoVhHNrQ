@@ -1,0 +1,19 @@
+import random
+
+questions = ["What is the capital of France?", 
+             "How many sides does a triangle have?",
+             "Who wrote the famous novel 'Pride and Prejudice'?",
+             "What is the chemical symbol for gold?",
+             "What is the largest mammal in the world?"]
+
+answers = ["Paris",
+           "3",
+           "Jane Austen",
+           "Au",
+           "Blue whale"]
+
+random_question = random.choice(questions)
+correct_answer = answers[questions.index(random_question)]
+
+print("Question: ", random_question)
+print("Answer: ", correct_answer)
